@@ -11,7 +11,7 @@ Each site gets one plain HTTP request (no headless browser), DNS lookups (MX, TX
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -26,7 +26,7 @@ run = client.actor("rel8ble/website-tech-stack-detector").call(run_input={
     "minConfidence": 50,       # drop weak single-signal guesses
 })
 
-for site in client.dataset(run["defaultDatasetId"]).iterate_items():
+for site in client.dataset(run.default_dataset_id).iterate_items():
     print(site["domain"], site["cms"], site["ecommerce"], site["cdn"], site["emailProvider"])
 ```
 

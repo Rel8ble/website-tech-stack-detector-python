@@ -35,7 +35,7 @@ run = client.actor("rel8ble/website-tech-stack-detector").call(run_input={
     "includeEvidence": False,  # keep the output small; the CSV only needs names
     "minConfidence": 50,       # drop weak single-signal guesses
 })
-sites = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+sites = list(client.dataset(run.default_dataset_id).iterate_items())
 
 LIST_COLS = ["cms", "ecommerce", "javascriptFrameworks", "analytics", "tagManagers",
              "marketingAutomation", "paymentProcessors", "cdn", "emailSenders", "dnsTechnologies"]
