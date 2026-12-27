@@ -2,7 +2,7 @@
 
 A short tutorial for running a **bulk website technology lookup** from Python with the [Website Tech Stack Detector](https://apify.com/rel8ble/website-tech-stack-detector) actor on Apify. Give it a list of domains and get one row per site: CMS, ecommerce platform, JavaScript frameworks, analytics, tag managers, payment processors, CDN, hosting, web server, plus the email provider (MX), the email senders authorised in SPF (Klaviyo, SendGrid, Mailgun, HubSpot...), the DNS provider and the TLS certificate. Every technology comes with a confidence score and the evidence that matched. No Wappalyzer or BuiltWith subscription, no browser extension. Useful for lead generation, CRM enrichment, competitor research and market sizing.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($3.00 per 1,000 websites). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($0.75 per 1,000 websites). The code in this repo is MIT-licensed.
 
 ## How it works
 
